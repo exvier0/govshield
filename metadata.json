@@ -1,0 +1,14 @@
+{
+  "dataset": "desireemcv/face-real-vs-fake",
+  "image_size": 128,
+  "mode": "LITE",
+  "selected_model": "baseline_mobilenet",
+  "architecture": "MobileNetV2",
+  "baseline_model": "baseline_mobilenet",
+  "threshold": 0.38999999999999996,
+  "real_label": 0,
+  "fake_label": 1,
+  "validation_auc": 0.9944713148847515,
+  "selection_metric": "validation ROC-AUC",
+  "threshold_method": "maximum validation F1"
+}
